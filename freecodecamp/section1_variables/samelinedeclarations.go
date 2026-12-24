@@ -5,9 +5,8 @@ import "fmt"
 
 func main2(){
 	//declare here 
-	congrats := "happy birthday!"
-	fmt.Println(congrats)
+	averageOpenRate, displayMessage := 23, "is the average open rate of your messages"
+	fmt.Println(averageOpenRate, displayMessage)
 
-	penniesPerText := 2.0 
-	fmt.Printf("The type of penniesPerText is %T\n", penniesPerText);
+	
 }
